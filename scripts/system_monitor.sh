@@ -11,6 +11,25 @@ disk_info=$(df -h /)
 # Disk Usage Percentage
 disk_usage=$(df -P / | awk 'NR==2 {gsub("%","",$5); print $5}')
 
+# CPU Usage Percentage
+cpu_usage=$(top -bn1 | awk -F'[, ]+' '/Cpu\(s\)/ {for(i=1;i<=NF;i++) if($i=="id") printf "%.1f",100-$(i-1)}')
+
+# Memory Usage Percentage
+memory_usage=$(free | awk '/Mem:/ {printf "%.1f", ($3/$2)*100}')
+
+# CPU and Memory Alerts
+if [ "${cpu_usage%.*}" -ge 80 ]; then
+    cpu_status="WARNING: CPU usage is HIGH!"
+else
+    cpu_status="OK: CPU usage is NORMAL."
+fi
+
+if [ "${memory_usage%.*}" -ge 80 ]; then
+    memory_status="WARNING: Memory usage is HIGH!"
+else
+    memory_status="OK: Memory usage is NORMAL."
+fi
+
 # Log File Path
 log_file="$(dirname "$0")/../logs/system_monitor.log"
 
@@ -28,6 +47,14 @@ echo "================================"
 
 echo "Hostname: $hostname_info"
 echo "Date: $date_info"
+
+echo ""
+echo "CPU Usage: $cpu_usage%"
+echo "$cpu_status"
+
+echo ""
+echo "Memory Usage: $memory_usage%"
+echo "$memory_status"
 
 echo ""
 echo "CPU Information:"
@@ -53,6 +80,13 @@ echo "Monitoring Completed"
     echo "Monitoring Report: $date_info"
     echo "Hostname: $hostname_info"
     echo "CPU: $cpu_info"
+
+    echo "CPU Usage: $cpu_usage%"
+    echo "CPU Status: $cpu_status"
+    echo "Memory Usage: $memory_usage%"
+    echo "Memory Status: $memory_status"
+
+
     echo "Memory: $memory_info"
     echo "Disk Usage: $disk_usage%"
     echo "Disk Status: $disk_status"
