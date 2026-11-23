@@ -1,0 +1,22 @@
+================================
+       NETWORK MONITOR
+================================
+
+Current Date:
+Mon Nov 23 11:59:24 PM IST 2026
+
+Gateway Connectivity:
+OK: Gateway is reachable
+
+Internet Connectivity:
+OK: Internet IP is reachable
+
+Network Interface Status:
+2: enp0s3: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq_codel state UP mode DEFAULT group default qlen 1000
+
+Network Errors:
+RX Errors: 9
+TX Errors: 0
+
+Network Monitoring Completed
+================================
