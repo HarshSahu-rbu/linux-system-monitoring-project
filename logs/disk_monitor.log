@@ -1,0 +1,20 @@
+================================
+        DISK MONITOR
+================================
+
+Current Date:
+Tue Nov 24 12:16:12 AM IST 2026
+
+Disk Usage:
+Filesystem           Size  Used Avail Use% Mounted on
+/dev/mapper/cs-root   22G  8.5G   14G  39% /
+
+Disk Usage Percentage: 39%
+OK: Disk usage is NORMAL.
+
+Inode Usage:
+Filesystem            Inodes  IUsed    IFree IUse% Mounted on
+/dev/mapper/cs-root 11509760 145148 11364612    2% /
+
+Disk Monitoring Completed
+================================
