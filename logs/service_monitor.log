@@ -1,0 +1,24 @@
+================================
+       SERVICE MONITOR
+================================
+
+Current Date:
+Mon Nov 23 01:27:15 PM IST 2026
+OK: sshd is running
+OK: crond is running
+OK: firewalld is running
+
+Service Monitoring Completed
+================================
+================================
+       SERVICE MONITOR
+================================
+
+Current Date:
+Mon Nov 23 01:27:31 PM IST 2026
+OK: sshd is running
+OK: crond is running
+OK: firewalld is running
+
+Service Monitoring Completed
+================================
