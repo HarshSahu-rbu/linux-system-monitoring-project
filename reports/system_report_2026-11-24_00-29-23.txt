@@ -1,0 +1,35 @@
+================================
+       SYSTEM HEALTH REPORT
+================================
+
+Report Date:
+Tue Nov 24 12:29:24 AM IST 2026
+
+Hostname:
+localhost.localdomain
+
+System Uptime:
+ 00:29:24 up 49 min,  3 users,  load average: 0.34, 0.21, 0.22
+
+CPU Usage:
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni, 93.8 id,  0.0 wa,  6.2 hi,  0.0 si,  0.0 st
+
+Memory Usage:
+               total        used        free      shared  buff/cache   available
+Mem:           1.7Gi       1.2Gi       156Mi        12Mi       518Mi       505Mi
+Swap:          2.0Gi        10Mi       2.0Gi
+
+Disk Usage:
+Filesystem           Size  Used Avail Use% Mounted on
+/dev/mapper/cs-root   22G  8.5G   14G  39% /
+
+Inode Usage:
+Filesystem            Inodes  IUsed    IFree IUse% Mounted on
+/dev/mapper/cs-root 11509760 145157 11364603    2% /
+
+Network Interface:
+2: enp0s3: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq_codel state UP mode DEFAULT group default qlen 1000
+
+================================
+       REPORT COMPLETED
+================================
